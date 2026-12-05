@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Персональный сайт начинающего QA-инженера">
+  <title>Ann | Junior QA Engineer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <a href="#home" class="logo">ANN<span>.QA</span></a>
+
+    <nav class="nav" id="nav">
+      <a href="#about">Обо мне</a>
+      <a href="#skills">Навыки</a>
+      <a href="#practice">Практика</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню">
+      ☰
+    </button>
+  </header>
+
+  <main>
+    <!-- Главный экран -->
+    <section class="hero section" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">HELLO, I'M ANN</p>
+        <h1>Junior<br>QA Engineer<span>.</span></h1>
+
+        <p class="hero-description">
+          Изучаю, проверяю, анализирую. Ищу ошибки и 
+          разбираюсь, как сделать продукты лучше.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#skills" class="button button-primary">Мои навыки</a>
+          <a href="#contacts" class="button button-secondary">Связаться</a>
+        </div>
+      </div>
+
+      <div class="hero-decoration">
+        <div class="decoration-circle"></div>
+        <div class="decoration-card">
+          <span>01</span>
+          <p>Curiosity</p>
+          <p>Attention to detail</p>
+          <p>Analytical thinking</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Обо мне -->
+    <section class="section about" id="about">
+      <p class="eyebrow">01 / ABOUT ME</p>
+      <h2>Немного обо мне</h2>
+
+      <div class="about-content">
+        <p>
+          Я начинающий тестировщик, изучаю QA и постепенно погружаюсь
+          в мир IT. Мне интересно разбираться в логике приложений,
+          находить несоответствия и анализировать поведение систем.
+        </p>
+
+        <p>
+          За плечами более восьми лет профессионального опыта в лаборатории.
+          Работа с точными данными, соблюдение инструкций и контроль качества
+          стали частью моей повседневной работы. Сейчас применяю эти навыки
+          в новом направлении.
+        </p>
+      </div>
+    </section>
+
+    <!-- Навыки -->
+    <section class="section skills" id="skills">
+      <p class="eyebrow">02 / SKILLS</p>
+      <h2>Навыки</h2>
+
+      <div class="skills-grid">
+  <article class="skill-card">
+    <span class="card-number">01</span>
+    <h3>Тестирование</h3>
+    <p>Функциональное, регрессионное и интеграционное тестирование, техники тест-дизайна.</p>
+  </article>
+
+  <article class="skill-card">
+    <span class="card-number">02</span>
+    <h3>Тестовая документация</h3>
+    <p>Чек-листы, тест-кейсы, баг-репорты, отчёты о тестировании.</p>
+  </article>
+
+  <article class="skill-card">
+    <span class="card-number">03</span>
+    <h3>API-тестирование</h3>
+    <p>REST API, HTTP-методы, статус-коды, JSON, заголовки и параметры запросов.</p>
+  </article>
+
+  <article class="skill-card">
+    <span class="card-number">04</span>
+    <h3>Инструменты</h3>
+    <p>Postman, DevTools, TestIT, Kibana, Grafana, Jaeger, DBeaver, MongoDB Compass.</p>
+  </article>
+
+  <article class="skill-card">
+    <span class="card-number">05</span>
+    <h3>Базы данных</h3>
+    <p>SQL, NoSQL, MongoDB, SELECT, JOIN, фильтрация и сортировка данных.</p>
+  </article>
+
+  <article class="skill-card">
+    <span class="card-number">06</span>
+    <h3>Веб-технологии</h3>
+    <p>HTML, CSS, клиент-серверная архитектура, основы сетевых протоколов.</p>
+  </article>
+</div>
+    </section>
+
+   
+<!-- Практика -->
+<section class="section practice" id="practice">
+  <p class="eyebrow">03 / PRACTICE</p>
+  <h2>Практика</h2>
+  <p class="section-description">
+    Примеры выполненных учебных задач по тестированию
+    веб-приложений и API.
+  </p>
+
+  <!-- 01. Чек-листы -->
+  <article class="practice-project">
+    <div class="practice-info">
+      <span class="card-number">01 / CHECKLISTS</span>
+      <h3>Чек-листы</h3>
+      <p>
+        Составление чек-листов для функционального тестирования
+        авторизации и API. Проработка позитивных и негативных сценариев.
+      </p>
+      <div class="practice-tags">
+        <span>Miro</span>
+        <span>Test design</span>
+        <span>Functional testing</span>
+      </div>
+    </div>
+
+    <div class="practice-gallery">
+      <button class="practice-image" type="button">
+        <img src="images/practice/miro/auth-01.png"
+             alt="Чек-лист тестирования авторизации, часть 1">
+      </button>
+      <button class="practice-image" type="button">
+        <img src="images/practice/miro/auth-02.png"
+             alt="Чек-лист тестирования авторизации, часть 2">
+      </button>
+      <button class="practice-image" type="button">
+        <img src="images/practice/miro/api-01.png"
+             alt="Чек-лист тестирования API">
+      </button>
+    </div>
+  </article>
+
+  <!-- 02. Тест-кейсы -->
+  <article class="practice-project">
+    <div class="practice-info">
+      <span class="card-number">02 / TEST CASES</span>
+      <h3>Тест-кейсы</h3>
+      <p>
+        Разработка и оформление тест-кейсов с описанием
+        предусловий, шагов выполнения и ожидаемых результатов.
+      </p>
+      <div class="practice-tags">
+        <span>Test IT</span>
+        <span>Test cases</span>
+      </div>
+    </div>
+
+    <div class="practice-gallery">
+      <button class="practice-image" type="button">
+        <img src="images/practice/test-it/test-case-01.png"
+             alt="Тест-кейсы, пример 1">
+      </button>
+      <button class="practice-image" type="button">
+        <img src="images/practice/test-it/test-case-02.png"
+             alt="Тест-кейсы, пример 2">
+      </button>
+    </div>
+  </article>
+
+  <!-- 03. API -->
+  <article class="practice-project">
+    <div class="practice-info">
+      <span class="card-number">03 / API TESTING</span>
+      <h3>API-тестирование</h3>
+      <p>
+        Отправка HTTP-запросов, работа с заголовками и телом
+        запроса, анализ ответов сервера и JSON.
+      </p>
+      <div class="practice-tags">
+        <span>Postman</span>
+        <span>REST API</span>
+        <span>JSON</span>
+      </div>
+    </div>
+
+    <div class="practice-gallery">
+      <button class="practice-image" type="button">
+        <img src="images/practice/postman/request-01.png"
+             alt="API-запрос в Postman, пример 1">
+      </button>
+      <button class="practice-image" type="button">
+        <img src="images/practice/postman/request-02.png"
+             alt="API-запрос в Postman, пример 2">
+      </button>
+    </div>
+  </article>
+
+  <!-- 04. Баг-репорты -->
+  <article class="practice-project">
+    <div class="practice-info">
+      <span class="card-number">04 / BUG REPORTS</span>
+      <h3>Баг-репорты</h3>
+      <p>
+        Документирование обнаруженных дефектов:
+        описание проблемы, шаги воспроизведения,
+        фактический и ожидаемый результаты.
+      </p>
+      <div class="practice-tags">
+        <span>Bug reports</span>
+        <span>Issue tracker</span>
+      </div>
+    </div>
+
+    <div class="practice-gallery">
+      <button class="practice-image" type="button">
+        <img src="images/practice/bugs/bug-01.png"
+             alt="Баг-репорт, пример 1">
+      </button>
+      <button class="practice-image" type="button">
+        <img src="images/practice/bugs/bug-02.png"
+             alt="Баг-репорт, пример 2">
+      </button>
+    </div>
+  </article>
+</section>
+
+
+    <!-- Контакты -->
+   <section class="section contacts" id="contacts">
+  <div class="section-heading">
+    <span class="section-label">05 / Контакты</span>
+    <h2>Связаться со мной</h2>
+  </div>
+
+  <div class="contacts-list">
+    <a href="mailto:annsonne93@gmail.com" class="contact-link">
+      <span>Email:</span>
+      <span>annsonne93@gmail.com</span>
+    </a>
+
+    <a href="https://t.me/AnnSonne" class="contact-link" target="_blank" rel="noopener noreferrer">
+      <span>Telegram:</span>
+      <span>@AnnSonne</span>
+    </a>
+  </div>
+</section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Ann · Junior QA Engineer</p>
+    <a href="#home">Наверх ↑</a>
+  </footer>
+
+ <!-- Просмотр изображений -->
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lightbox-close" type="button" aria-label="Закрыть">
+    &times;
+  </button>
+  <img src="" alt="" id="lightbox-image">
+  <script src="script.js"></script>
+</div> 
+</body>
+</html>
